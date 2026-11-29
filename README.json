@@ -18,7 +18,7 @@
                 "language": "Kotlin",
                 "license": null,
                 "last_commit": "2024-07-25T13:30:32Z",
-                "open_issues": 14,
+                "open_issues": 15,
                 "owner": "androiddevnotes",
                 "repo": "awesome-jetpack-compose-android-apps",
                 "stars": 1534,
@@ -119,7 +119,7 @@
                     "open_issues": 150,
                     "owner": "trakt",
                     "repo": "showly",
-                    "stars": 1476,
+                    "stars": 1477,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T22:28:21.135Z"
@@ -136,11 +136,11 @@
                     "id": 345422733,
                     "language": "Kotlin",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-25T18:07:21Z",
+                    "last_commit": "2026-11-29T06:06:54Z",
                     "open_issues": 1,
                     "owner": "Hamza417",
                     "repo": "Inure",
-                    "stars": 2023,
+                    "stars": 2024,
                     "topics": [
                       "android",
                       "android-app",
@@ -238,8 +238,8 @@
                     "id": 24188186,
                     "language": "Kotlin",
                     "license": null,
-                    "last_commit": "2026-11-28T08:58:34Z",
-                    "open_issues": 47,
+                    "last_commit": "2026-11-29T14:15:12Z",
+                    "open_issues": 35,
                     "owner": "phicdy",
                     "repo": "MyCuration",
                     "stars": 32,
@@ -330,7 +330,7 @@
                     "open_issues": 23,
                     "owner": "Chesire",
                     "repo": "Nekome",
-                    "stars": 521,
+                    "stars": 522,
                     "topics": [
                       "android",
                       "android-app",
@@ -366,7 +366,7 @@
                     "id": 229804414,
                     "language": "Kotlin",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T19:13:11Z",
+                    "last_commit": "2026-11-28T23:01:06Z",
                     "open_issues": 40,
                     "owner": "vmiklos",
                     "repo": "plees-tracker",
@@ -396,7 +396,7 @@
                     "open_issues": 28,
                     "owner": "rumboalla",
                     "repo": "apkupdater",
-                    "stars": 4102,
+                    "stars": 4103,
                     "topics": [
                       "android",
                       "apk",
@@ -503,7 +503,7 @@
                     "open_issues": 26,
                     "owner": "skydoves",
                     "repo": "Pokedex",
-                    "stars": 8394,
+                    "stars": 8393,
                     "topics": [
                       "android",
                       "coroutines",
@@ -654,7 +654,7 @@
                     "id": 16598287,
                     "language": "Kotlin",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T00:58:32Z",
+                    "last_commit": "2026-11-28T23:59:10Z",
                     "open_issues": 40,
                     "owner": "muzei",
                     "repo": "muzei",
@@ -679,7 +679,7 @@
                     "open_issues": 4,
                     "owner": "VIPyinzhiwei",
                     "repo": "Eyepetizer",
-                    "stars": 2139,
+                    "stars": 2140,
                     "topics": [
                       "android",
                       "android-jetpack",
@@ -958,7 +958,7 @@
                     "open_issues": 526,
                     "owner": "moezbhatti",
                     "repo": "qksms",
-                    "stars": 4595,
+                    "stars": 4596,
                     "topics": [
                       "android",
                       "dagger2",
@@ -1224,7 +1224,7 @@
                     "open_issues": 0,
                     "owner": "mozilla-mobile",
                     "repo": "fenix",
-                    "stars": 6376,
+                    "stars": 6377,
                     "topics": [
                       "android",
                       "browser",
@@ -2755,7 +2755,7 @@
                     "open_issues": 0,
                     "owner": "utsmannn",
                     "repo": "hiya-hiya-hiya",
-                    "stars": 187,
+                    "stars": 188,
                     "topics": [
                       "chat",
                       "fcm",
@@ -3743,7 +3743,7 @@
                     "id": 115441256,
                     "language": "C#",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T19:56:33Z",
+                    "last_commit": "2026-11-29T20:10:52Z",
                     "open_issues": 0,
                     "owner": "sanogueralorenzo",
                     "repo": "sanogueralorenzo.github.io",
@@ -4324,7 +4324,7 @@
             "open_issues": 78,
             "owner": "shadowsocks",
             "repo": "shadowsocks-android",
-            "stars": 36862,
+            "stars": 36864,
             "topics": [
               "android",
               "shadowsocks"
@@ -4449,7 +4449,7 @@
             "open_issues": 370,
             "owner": "google",
             "repo": "dagger",
-            "stars": 17687,
+            "stars": 17690,
             "topics": []
           },
           "first_seen": "2026-08-28T22:28:21.135Z"
@@ -4459,7 +4459,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:19:52.095Z",
+    "last_updated": "2026-11-29T20:42:18.200Z",
     "original_repository_info": {
       "archived": false,
       "description": "👓 A curated list of awesome android kotlin apps by open-source contributors.",
